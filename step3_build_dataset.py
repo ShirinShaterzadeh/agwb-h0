@@ -318,16 +318,4 @@ if __name__ == "__main__":
         print("Nothing run. Pass a command: " + ", ".join(COMMANDS)
               + "  (in a notebook, call e.g. benchmark() directly)")
 
-# %%
-benchmark()
 
-# %%
-convergence()
-
-# %%
-checks()
-
-# %%
-convergence()
-
-# %%
